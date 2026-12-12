@@ -1,0 +1,125 @@
+<!-- Main Content -->
+<div class="content">
+    <div id="form-box">
+        <div class="user-info">
+            User ID : <strong id="ui-userid"></strong>
+            &nbsp; | &nbsp;
+            Time : <strong id="ui-logintime"></strong>
+        </div>
+       <div class="patient-search">
+            <input type="text" id="search-patient"         placeholder="Search by Name">
+            <button type="button" id="search-btn">Search</button>
+        </div>
+        <div id="search-results"></div>
+
+       <form id="patient-form">
+        <input type="hidden" id="patient-id">
+        <!-- Patient Details Row 1 -->
+        <div class="row">
+            <label>Patient Name :</label>
+            <select id="patient-title">
+                <option>Mr.</option>
+                <option>Mrs.</option>
+                <option>Miss.</option>
+                <option>Master.</option>
+                <option>Smt.</option>
+                <option>Other</option>
+            </select>
+            <input type="text" id="patient-name" placeholder="Enter Name">
+
+            <label class="right">
+                Patient Age :
+            </label>
+            <input type="number" id="patient-age" class="small" placeholder="Age">
+            <select class="small" id="patient-age-unit">
+                <option>Years</option>
+                <option>Months</option>
+            </select>
+        </div>
+
+        <!-- Patient Details Row 2 -->
+        <div class="row">
+            <label>
+                Gender :
+            </label>
+            <select id="patient-gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label class="right">
+                Patient Phone (Optional) :
+            </label>
+            <input type="text" id="patient-phone" placeholder="Enter Phone">
+        </div>
+
+        <!-- Doctor Selection Row -->
+        <div class="row">
+            <label>
+                Select Doctor :
+            </label>
+            <select id="doctorSelect" name="doctor_id" class="wide">
+                <option value="">-- Select Doctor --</option>
+            </select>
+
+
+            <label class="right">
+                Doctor Name :
+            </label>
+            <input type="text" id="doctor-name" placeholder="Enter Doctor Name">
+        </div>
+
+        <!-- Sample Collection Row -->
+        <div class="row">
+            <label>
+                Sample Collected At :
+            </label>
+            <select class="wide" id="sample-collected">
+                <option>Inside Lab</option>
+                <option>Outside Lab</option>
+            </select>
+        </div>
+
+        <!-- <hr> -->
+
+        <!-- Total Bill -->
+        <div class="bill">
+            <strong>Total Bill : Rs. <span id="total-bill">0</span></strong>
+        </div>
+
+        <!-- Test Selection Section -->
+        <div class="test-section">
+            <div class="test-box" id="available-tests">
+                <p>Available Tests</p>
+                <!-- Dynamically list tests here -->
+            </div>
+
+            <div class="test-box" id="selected-tests">
+                <p>Selected Tests</p>
+                <!-- User selected tests will appear here -->
+            </div>
+
+            <div class="test-actions">
+                <button type="button" id="add-test">→ Add</button>
+                <button type="button" id="remove-test">← Remove</button>
+
+            </div>
+        </div>
+
+        <!-- Save Button -->
+        
+        
+        <div class="patient-form-btn">
+            <button type="submit" id="save-patient">Save</button>
+
+            <button type="button" id="print-bill-btn">Print Bill</button>
+
+            <button type="button" id="clear-form-btn">clear</button>
+
+        </div>
+        
+        
+        </form>
+    </div>
+</div>

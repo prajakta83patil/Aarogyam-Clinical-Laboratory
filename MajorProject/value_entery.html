@@ -1,0 +1,39 @@
+<div class="panel">
+    <div class="patient-info" id="patient-info">
+        <p><strong>Name:</strong> <span id="p-name"></span></p>
+        <p><strong>Age:</strong> <span id="p-age"></span></p>
+        <p><strong>Gender:</strong> <span id="p-gender"></span></p>
+        <p><strong>Date:</strong> <span id="p-date"></span></p>
+    </div>
+
+    <div class="panel-inner">
+        <!-- TABLE -->
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Sub-Test</th>
+                    <th>Value</th>
+                    <th>Unit</th>
+                    <th>Normal Range</th>
+                </tr>
+            </thead>
+            <tbody id="report-table-body">
+                <!-- JS loads rows -->
+            </tbody>
+        </table>
+
+        <!-- BUTTONS -->
+        <div id="actionButtons">
+            <button id="saveBtn" class="common-btn">💾 Save</button>
+            <button id="sendToMdBtn" class="md-btn" style="display:none;">Send To MD</button>
+            <button id="sendQueryBtn"  onclick="submitMdQuery()" class="md-btn">Send Query</button>
+            <button id="approveBtn" class="md-btn">Approve</button>
+            <button id="printWithBtn" class="md-btn" >Print With Letterhead</button>
+            <button id="printWithoutBtn" class="md-btn">Print Without Letterhead</button>
+            <button class="common-btn backBtn"  id="backBtn" onclick="backToGenerate(currentPatientId,currentReportId)">↩ Back</button>
+        </div>
+
+        <div id="mdQueryBoxDisplay"></div>
+        <textarea id="mdQueryBox" style="display:none" placeholder="Enter Query"></textarea>
+    </div>
+</div>

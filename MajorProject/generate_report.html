@@ -1,0 +1,43 @@
+<!-- Main Content -->
+    <div class="generate-report-container">
+
+        <div class="user-info">
+            User ID : <strong id="ui-userid"></strong>
+            &nbsp; | &nbsp;
+            Login Time : <strong id="ui-logintime"></strong>
+        </div>
+
+        <h2>Generate Report</h2>
+
+        <!-- Search Options -->
+        <div class="search-container">
+            <div  class="search-name">
+                <label>Search by Name</label>
+                <input id="search-name" type="text" placeholder="Enter name">
+            </div>
+
+            <div  class="search-date">
+                <label>Search by Date</label>
+                <input id="search-date" type="date">
+            </div>
+            <button id="search-patient-btn" onclick="searchReportPatients()">Search</button>
+        </div>
+
+
+        <table id="Patients-table">
+            <thead id="Patient-list">
+                <tr>
+                    <th>S.No</th>
+                    <th>Patient Name</th>
+                    <th>Age</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="report-patient-body">
+               <!-- < js loaded here > -->
+            </tbody>
+        </table>
+    </div>
+
+

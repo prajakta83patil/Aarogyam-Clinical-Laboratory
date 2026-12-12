@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+font-family: Arial;
+font-size:12px;
+}
+
+
+.labname{
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+.address{
+text-align:center;
+font-size:9px;
+}
+
+.machine{
+text-align:center;
+font-size:10px;
+}
+
+.patient{
+    
+margin-top:20px;
+}
+
+.sign{
+margin-top:40px;
+width:100%;
+}
+#testname{
+    align-items: center;
+    margin-left: 80px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<table width="100%">
+
+<tr>
+<br>
+<td width="20%">
+<img src="{{logo}}" height="90">
+</td>
+
+<td width="80%">
+
+<div class="labname">
+AAROGYAM LABORATORY
+</div>
+
+<span class="address">
+Near Niltara Hotel, Basement (Gala No. 4), Ichalkaranji - Hatkanangale Road, Korochi. 416109
+</span>
+<br>
+<span class="machine">
+Fully automated Haematology Analyser Mindray BC-5000
+</span>
+<br>
+<hr color: darkgreen;>
+</td>
+
+</tr>
+
+</table>
+
+
+
+<div class="patient">
+
+<table width="100%" cellpadding="4">
+
+<tr>
+<td width="50%">
+<b>Patient Name:</b> {{name}}
+</td>
+
+<td width="50%">
+<b>Register No:</b> {{register_no}}
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Age:</b> {{age}}
+</td>
+
+<td width="50%">
+<b>Sample Collected At:</b> {{sample_collected}}
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Gender:</b> {{gender}}
+</td>
+
+<td width="50%">
+<b>Rgistered on:</b> {{date}}
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Refered By:</b> {{doctor_name}}
+</td>
+
+<td width="50%">
+<b>Reported On:</b> {{reported_on}}
+</td>
+</tr>
+</table>
+</div>
+<hr>
+
+ {{test_rows}}
+
+
+
+<br>
+
+<!-- <b>Description:</b> {{description}} -->
+
+<br><br>
+
+<table class="sign">
+
+<tr>
+
+<td width="50%">
+<b>Technician:</b> {{technician_name}}
+</td>
+
+<td width="50%" align="right">
+<img src="{{md_signature}}" height="60"><br>
+<b>MD:</b> {{md_name}}
+</td>
+
+</tr>
+
+</table>
+
+</body>
+</html>

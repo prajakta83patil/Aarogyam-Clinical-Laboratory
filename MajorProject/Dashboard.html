@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aarogyam Lab</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Aarogyam Lab</h2>
+        <button onclick="loadDashboard()">Dashboard</button>
+        <button id="loadPatientEntry" onclick="loadPatientEntry()">Patient Entry</button>
+        <button id="mdBtn" onclick="openMDPanel()">MD Panel</button>
+        <button onclick="loadGenerateReport()">Generate Report</button>
+        <button onclick="loadTestMaster()">Test Master</button>
+        <button onclick="loadDoctorMaster()">Doctor Master</button>
+        <button onclick="openHistory()">Patient History</button>
+        <button id="adminBtn" onclick="loadAdminPanel()">Users</button>
+        <!-- <li onclick="loadAdminPanel()">
+    Admin Panel
+</li> -->
+
+        <button class="logout"><a href="logout.php">Logout</a></button>
+        
+
+    </div>
+
+    <!-- Main Area -->
+    <div class="main">
+        <div id="content-area" class="card">
+            
+
+            <!-- <h2>Welcome to Aarogyam Lab Dashboard</h2> -->
+            
+        </div>
+    </div>
+    
+
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

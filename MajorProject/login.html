@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aarogyam Lab</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body class="login-bg">
+
+<div class="login-card">
+
+    <!-- ERROR MESSAGE BOX -->
+    <div id="errorBox" class="error-box"></div>
+
+    <!-- LOGIN FORM -->
+    <div id="loginForm" class="auth-form active">
+        <h2>Login</h2>
+
+        <form action="login.php" method="post">
+            <input type="text" name="userId" placeholder="User ID" required>
+            <input type="password" name="password" placeholder="Password" required>
+
+            <button class="login-btn">Login</button>
+        </form>
+
+        <p class="link" onclick="showRegister()">Not registered? Register</p>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="registerForm" class="auth-form">
+        <h2>Register</h2>
+
+        <form action="register.php" method="post">
+        <label>Username</label>
+        <input type="text" name="username" id="username" required>
+
+        <label>Qualification</label>
+        <input type="text" id="qualification" name="qualification" required>
+
+        <label id="register-form">Role</label>
+        <br>
+        <select name="role" required>
+        <option value="technician">Technician</option>
+        <option value="md">MD</option>
+        </select>
+
+        <br>
+
+        <label >User ID</label>
+        <input type="text" name="userId" id="userId" required>
+
+        <label>Password</label>
+        <input type="password" name="password" id="regPass" required>
+
+        <label>Confirm Password</label>
+        <input type="password" name="conformpass" id="regConfirm" required>
+
+        
+
+        <div class="btn-group">
+            <button class="btn register-btn" type="submit">Register</button>
+            <!-- <button class="btn register-btn" type="button"
+                onclick="window.location.href='login.html'">
+                Back
+            </button> -->
+        </div>
+
+        <p class="link" onclick="showLogin()">Already have account? Login</p>
+    </div>
+
+</div>
+
+<script src="./js/script.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const error = params.get("error");
+
+if (error) {
+    const errorBox = document.getElementById("errorBox");
+    errorBox.innerText = error;
+    errorBox.style.display = "block";
+}
+</script>
+
+</body>
+</html>

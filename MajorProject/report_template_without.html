@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+font-family: Arial;
+font-size:12px;
+}
+
+
+.labname{
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+.address{
+text-align:center;
+font-size:9px;
+}
+
+.machine{
+text-align:center;
+font-size:10px;
+}
+
+.patient{
+    
+margin-top:20px;
+}
+
+.sign{
+margin-top:40px;
+width:100%;
+}
+#testname{
+    align-items: center;
+    margin-left: 80px;
+}
+
+</style>
+
+</head>
+
+<body>
+<table width="100%">
+<tr>
+<td height="100"></td>
+</tr>
+</table>
+
+
+
+<div class="patient">
+
+<table width="100%" cellpadding="4">
+
+<tr>
+<td width="50%">
+<b>Patient Name:</b> {{name}}
+</td>
+
+<td width="50%">
+<b>Register No:</b> {{register_no}}
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Age:</b> {{age}}
+</td>
+
+<td width="50%">
+<b>Sample Collected At:</b> {{sample_collected}}
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Gender:</b> {{gender}}
+</td>
+
+<td width="50%">
+<b>Rgistered on:</b> {{date}}
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<b>Refered By:</b> {{doctor_name}}
+</td>
+
+<td width="50%">
+<b>Reported On:</b> {{reported_on}}
+</td>
+</tr>
+
+</table>
+
+
+</div>
+<hr>
+<!-- <hr> -->
+
+<br>
+
+<!-- <div style="text-align:center;font-size:14px;font-weight:bold;">
+{{main_test}}
+</div> -->
+
+<br>
+<!-- 
+<table border="1" width="100%" cellpadding="6">
+
+<tr style="font-weight:bold">
+<th width="40%">Test</th>
+<th width="20%" align="center">Result</th>
+<th width="20%" align="center">Unit</th>
+<th width="20%" align="center">Range</th>
+</tr> -->
+
+
+ {{test_rows}}
+
+<!-- </table> -->
+
+<br>
+
+<!-- <b>Description:</b> {{description}} -->
+
+<br><br>
+
+<table class="sign">
+
+<tr>
+
+<td width="50%">
+<b>Technician:</b> {{technician_name}}
+</td>
+
+<td width="50%" align="right">
+<img height="60"><br>
+<b>MD:</b> {{md_name}}
+</td>
+
+</tr>
+
+</table>
+
+</body>
+</html>
